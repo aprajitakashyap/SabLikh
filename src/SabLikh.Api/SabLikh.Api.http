@@ -1,0 +1,6 @@
+@SabLikh.Api_HostAddress = http://localhost:5258
+
+GET {{SabLikh.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
